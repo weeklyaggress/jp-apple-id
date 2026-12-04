@@ -5,12 +5,14 @@
 <p align="center">
   <a href="https://nbid666.com/products/upstream-1-14-1787508495184?utm_source=github&utm_medium=repo&utm_campaign=jp-region"><img src="assets/jp_buy.png" alt="日区 Apple ID ¥10.9 立即购买" height="64"></a>
   <br><br>
-  <a href="https://nbid666.com/categories/JP?utm_source=github&utm_medium=repo&utm_campaign=jp-region"><img src="assets/jp_all.png" alt="日本区全部商品" height="64"></a>
+  <a href="https://nbid666.com/products?utm_source=github&utm_medium=repo&utm_campaign=jp-region"><img src="assets/jp_all.png" alt="日本区全部商品" height="64"></a>
   <br><br>
   <a href="https://nbid666.com/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=jp-region"><img src="assets/jp_guide.png" alt="日区使用教程" height="64"></a>
 </p>
 
 <p align="center"><b>① 日区账号</b> ¥10.9 自动发货 ｜ <b>② 全部商品</b> 实时价格 ｜ <b>③ 使用教程</b> 验号步骤</p>
+
+<p align="center">按钮点不开？直接点文字：<a href="https://nbid666.com/products/upstream-1-14-1787508495184?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=jp-region">日区商品</a> · <a href="https://nbid666.com/products?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=jp-region">全部商品</a> · <a href="https://nbid666.com/blog/apple-id-region-guide?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=jp-region">使用教程</a></p>
 
 > 2026-12-04 更新｜最近问日区账号的人明显变多，把用途、价格和验号一次写清楚。
 
