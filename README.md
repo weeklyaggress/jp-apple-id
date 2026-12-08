@@ -74,16 +74,17 @@
 更多区域对比：[八大区域用途与选择指南](https://nbid666.com/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=jp-region) · [苹果 ID 购买指南](https://nbid666.com/blog/apple-id-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=jp-region)
 
 <!-- AUTO-REFRESH:START -->
-## 最新动态（2026-12-06）
+## 最新动态（2026-12-08）
 
 - 当前价格：日本区独享老号 **¥10.90**，有库存
-- 库存：12 件（自动发货）
-- 今日提示：只下一次用免费共享号；长期用、要更新，直接买独享老号。
+- 库存：160 件（自动发货）
+- 今日提示：买号前确认带密保、能改密码，不然控制权还在卖家手里。
 <!-- AUTO-REFRESH:END -->
 
 <!-- UPDATE-LOG:START -->
 ## 更新记录
 
+- 2026-12-08：更新价格/库存快照，并追加一条使用提示。
 - 2026-12-06：更新价格/库存快照，并追加一条使用提示。
 - 2026-12-04：更新价格/库存快照，并追加一条使用提示。
 <!-- UPDATE-LOG:END -->
